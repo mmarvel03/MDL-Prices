@@ -1,0 +1,184 @@
+# cheie;pret(lei);unitate(buc|kg|l);pret_bucata_sau_ambalaj;denumire;sursa
+# sursa: L = pret real Linella (linella.md, octombrie 2026), E = estimare (NU e din Linella, de inlocuit)
+lapte;17.69;l;;Lapte 2.5% 1L JLC;L
+iaurt;8.49;buc;;Iaurt Activia natural 125g;L
+smantana;26.99;buc;;Smantana 20% 350g (promotie);L
+oua;3.39;buc;33.90;Oua de gaina M 10 buc;L
+ou;3.39;buc;33.90;Oua de gaina M 10 buc;L
+paste;24.99;buc;;Paste Barilla Spaghetti 500g;L
+macaroane;24.99;buc;;Paste Barilla Spaghetti 500g;L
+spaghete;24.99;buc;;Paste Barilla Spaghetti 500g;L
+ulei;42.92;l;40.99;Ulei floarea-soarelui Floris 0.955l;L
+ulei de floarea soarelui;42.92;l;40.99;Ulei floarea-soarelui Floris 0.955l;L
+apa;4.71;l;;Apa minerala plata 7l Aqua Uniqa;L
+apa minerala;4.71;l;;Apa minerala plata 7l Aqua Uniqa;L
+banane;33.49;kg;;Banane Colombia;L
+banana;33.49;kg;;Banane Colombia;L
+carne de pui;63.99;kg;;Pulpa de pui Porumbaca;L
+pulpe;63.99;kg;;Pulpa de pui Porumbaca;L
+pui;63.99;kg;;Pulpa de pui Porumbaca;L
+# ---- estimari (E) ----
+paine;12;buc;;;E
+painica;4;buc;;;E
+covrigi;5;buc;;;E
+lapte praf;180;kg;90;;E
+unt;200;kg;40;Unt;E
+kefir;22;l;;Chefir;E
+branza de vaci;110;kg;44;;E
+branza;150;kg;60;;E
+cascaval;190;kg;57;;E
+telemea;130;kg;52;;E
+piept de pui;95;kg;;;E
+carne de porc;110;kg;;;E
+carne de vita;170;kg;;;E
+carne tocata;100;kg;;;E
+carne;110;kg;;;E
+carnati;150;kg;;;E
+salam;180;kg;;;E
+sunca;170;kg;;;E
+peste;90;kg;;;E
+cartofi;12;kg;3;;E
+cartof;12;kg;3;;E
+ceapa;10;kg;2;;E
+usturoi;120;kg;6;;E
+morcov;14;kg;2;;E
+morcovi;14;kg;2;;E
+rosii;40;kg;8;;E
+castraveti;32;kg;6;;E
+ardei;45;kg;8;;E
+varza;10;kg;30;;E
+mere;22;kg;5;;E
+mar;22;kg;5;;E
+pere;28;kg;6;;E
+portocale;38;kg;8;;E
+lamai;50;kg;8;;E
+lamaie;50;kg;8;;E
+struguri;45;kg;;;E
+zahar;22;kg;22;;E
+faina;18;kg;18;;E
+orez;32;kg;16;;E
+gris;20;kg;10;;E
+fasole;38;kg;19;;E
+otet;12;buc;;;E
+miere;120;kg;60;;E
+gem;28;buc;;;E
+sare;8;buc;;;E
+piper;12;buc;;;E
+cafea;280;kg;70;;E
+ceai;25;buc;;;E
+suc;22;l;;Suc;E
+bere;18;buc;;;E
+vin;90;buc;;;E
+ciocolata;22;buc;;;E
+biscuiti;18;buc;;;E
+napolitane;15;buc;;;E
+bomboane;45;kg;22;;E
+chipsuri;28;buc;;;E
+detergent;90;buc;;;E
+sapun;15;buc;;;E
+sampon;55;buc;;;E
+pasta de dinti;35;buc;;;E
+hartie igienica;50;buc;;;E
+servetele;12;buc;;;E
+
+# ---- estimari extinse (E) – preturi orientative, se inlocuiesc cu preturi reale prin actualizarea datelor ----
+mandarine;40;kg;5;;E
+capsuni;120;kg;;;E
+piersici;50;kg;;;E
+pepene;12;kg;;;E
+kiwi;70;kg;8;;E
+ananas;45;kg;;;E
+rosie;45;kg;;;E
+castravete;35;kg;5;;E
+sfecla;9;kg;;;E
+vinete;35;kg;;;E
+dovlecei;25;kg;;;E
+conopida;35;kg;;;E
+ciuperci;90;kg;;;E
+salata;18;buc;;;E
+verdeata;10;buc;;;E
+patrunjel;10;buc;;;E
+marar;10;buc;;;E
+broccoli;45;kg;;;E
+spanac;60;kg;;;E
+hrisca;45;kg;;;E
+bulgur;38;kg;;;E
+cuscus;40;kg;;;E
+linte;45;kg;;;E
+naut;45;kg;;;E
+malai;18;kg;;;E
+ovaz;35;kg;;;E
+fulgi de ovaz;35;kg;;;E
+cereale;70;kg;;;E
+musli;90;kg;;;E
+drojdie;5;buc;;;E
+maioneza;28;buc;;;E
+ketchup;22;buc;;;E
+mustar;16;buc;;;E
+dulceata;40;buc;;;E
+sos;25;buc;;;E
+condimente;12;buc;;;E
+paine alba;12;buc;;;E
+paine neagra;14;buc;;;E
+lipie;12;buc;;;E
+chifla;5;buc;;;E
+franzela;8;buc;;;E
+baghete;10;buc;;;E
+cornuri;6;buc;;;E
+cozonac;55;buc;;;E
+placinta;15;buc;;;E
+mascarpone;45;buc;;;E
+ricotta;40;buc;;;E
+mozzarella;35;buc;;;E
+urda;100;kg;40;;E
+frisca;35;buc;;;E
+sana;20;l;;;E
+branzica;12;buc;;;E
+parizer;100;kg;;;E
+crenvursti;110;kg;;;E
+mici;120;kg;;;E
+bacon;180;kg;;;E
+slanina;110;kg;;;E
+pate;18;buc;;;E
+curcan;95;kg;;;E
+fileu de pui;95;kg;;;E
+aripioare;60;kg;;;E
+ficat;45;kg;;;E
+cotlet;120;kg;;;E
+hering;60;kg;;;E
+macrou;80;kg;;;E
+somon;350;kg;;;E
+ton;38;buc;;Conserva de ton;E
+conserva;30;buc;;;E
+conserve;30;buc;;;E
+mazare;22;buc;;;E
+porumb;20;buc;;;E
+cola;17;l;;;E
+nectar;22;l;;;E
+compot;30;buc;;;E
+limonada;18;l;;;E
+sirop;45;buc;;;E
+energizant;22;buc;;;E
+cacao;40;buc;;;E
+nes;70;buc;;;E
+cappuccino;55;buc;;;E
+caramele;60;kg;;;E
+jeleuri;80;kg;;;E
+halva;60;kg;;;E
+seminte;12;buc;;;E
+popcorn;18;buc;;;E
+vafe;18;buc;;;E
+prosop de hartie;20;buc;;;E
+burete;5;buc;;;E
+saci de gunoi;15;buc;;;E
+detergent de vase;30;buc;;;E
+praf de spalat;110;buc;;;E
+balsam de rufe;70;buc;;;E
+deodorant;55;buc;;;E
+gel de dus;55;buc;;;E
+periuta de dinti;25;buc;;;E
+scutece;180;buc;;;E
+pampers;180;buc;;;E
+baterii;40;buc;;;E
+becuri;30;buc;;;E
+oua de prepelita;30;buc;;;E

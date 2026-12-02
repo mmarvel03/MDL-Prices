@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "notes": "Preturi si produse actualizate",
+  "files": [
+    {
+      "name": "labels.txt",
+      "url": "labels.txt",
+      "sha256": "390393878036b9271cef1b78bb3003342a4e048b1c8dcf551af3e72f2147b2f6"
+    },
+    {
+      "name": "prices.csv",
+      "url": "prices.csv",
+      "sha256": "dd3fa6caaf371c7ed5473df2f221c5a826ed730602353ef122b33880e0398dfb"
+    },
+    {
+      "name": "stores.csv",
+      "url": "stores.csv",
+      "sha256": "0321cf20f8c4e2bb7204014177188594c643c31de3c991a84a2a194ff9719f2f"
+    }
+  ]
+}
