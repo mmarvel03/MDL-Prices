@@ -18,167 +18,167 @@ carne de pui;63.99;kg;;Pulpa de pui Porumbaca;L
 pulpe;63.99;kg;;Pulpa de pui Porumbaca;L
 pui;63.99;kg;;Pulpa de pui Porumbaca;L
 # ---- estimari (E) ----
-paine;12;buc;;;E
+paine;18;buc;;;L
 painica;4;buc;;;E
-covrigi;5;buc;;;E
+covrigi;11;buc;;;L
 lapte praf;180;kg;90;;E
-unt;200;kg;40;Unt;E
+unt;171.8;kg;40;Unt;L
 kefir;22;l;;Chefir;E
-branza de vaci;110;kg;44;;E
-branza;150;kg;60;;E
-cascaval;190;kg;57;;E
+branza de vaci;73.7;kg;44;;L
+branza;166.2;kg;60;;L
+cascaval;173.3;kg;57;;L
 telemea;130;kg;52;;E
-piept de pui;95;kg;;;E
-carne de porc;110;kg;;;E
+piept de pui;85.6;kg;;;L
+carne de porc;91;kg;;;L
 carne de vita;170;kg;;;E
-carne tocata;100;kg;;;E
-carne;110;kg;;;E
+carne tocata;89.9;kg;;;L
+carne;90;kg;;;L
 carnati;150;kg;;;E
-salam;180;kg;;;E
-sunca;170;kg;;;E
-peste;90;kg;;;E
-cartofi;12;kg;3;;E
-cartof;12;kg;3;;E
-ceapa;10;kg;2;;E
+salam;139;kg;;;L
+sunca;128;kg;;;L
+peste;86.5;kg;;;L
+cartofi;52.3;kg;3;;L
+cartof;52.3;kg;3;;L
+ceapa;179.5;kg;2;;L
 usturoi;120;kg;6;;E
 morcov;14;kg;2;;E
 morcovi;14;kg;2;;E
-rosii;40;kg;8;;E
+rosii;62.8;kg;8;;L
 castraveti;32;kg;6;;E
-ardei;45;kg;8;;E
-varza;10;kg;30;;E
+ardei;83.8;kg;8;;L
+varza;36.2;kg;30;;L
 mere;22;kg;5;;E
-mar;22;kg;5;;E
+mar;369.7;kg;5;;L
 pere;28;kg;6;;E
-portocale;38;kg;8;;E
-lamai;50;kg;8;;E
-lamaie;50;kg;8;;E
+portocale;100.5;kg;8;;L
+lamai;52;kg;8;;L
+lamaie;52;kg;8;;L
 struguri;45;kg;;;E
-zahar;22;kg;22;;E
-faina;18;kg;18;;E
-orez;32;kg;16;;E
+zahar;44.1;kg;22;;L
+faina;9.7;kg;18;;L
+orez;31.9;kg;16;;L
 gris;20;kg;10;;E
-fasole;38;kg;19;;E
-otet;12;buc;;;E
-miere;120;kg;60;;E
-gem;28;buc;;;E
-sare;8;buc;;;E
+fasole;40;kg;19;;L
+otet;27;buc;;;L
+miere;125.4;kg;60;;L
+gem;18;buc;;;L
+sare;12;buc;;;L
 piper;12;buc;;;E
-cafea;280;kg;70;;E
-ceai;25;buc;;;E
-suc;22;l;;Suc;E
+cafea;429;kg;70;;L
+ceai;33;buc;;;L
+suc;29.4;l;;Suc;L
 bere;18;buc;;;E
-vin;90;buc;;;E
-ciocolata;22;buc;;;E
-biscuiti;18;buc;;;E
+vin;84;buc;;;L
+ciocolata;23;buc;;;L
+biscuiti;19;buc;;;L
 napolitane;15;buc;;;E
-bomboane;45;kg;22;;E
-chipsuri;28;buc;;;E
-detergent;90;buc;;;E
-sapun;15;buc;;;E
-sampon;55;buc;;;E
-pasta de dinti;35;buc;;;E
-hartie igienica;50;buc;;;E
-servetele;12;buc;;;E
+bomboane;156;kg;22;;L
+chipsuri;25;buc;;;L
+detergent;139;buc;;;L
+sapun;41;buc;;;L
+sampon;85;buc;;;L
+pasta de dinti;42;buc;;;L
+hartie igienica;40;buc;;;L
+servetele;26;buc;;;L
 
 # ---- estimari extinse (E) – preturi orientative, se inlocuiesc cu preturi reale prin actualizarea datelor ----
 mandarine;40;kg;5;;E
-capsuni;120;kg;;;E
-piersici;50;kg;;;E
+capsuni;90.6;kg;;;L
+piersici;46.6;kg;;;L
 pepene;12;kg;;;E
 kiwi;70;kg;8;;E
-ananas;45;kg;;;E
-rosie;45;kg;;;E
+ananas;52.9;kg;;;L
+rosie;62.8;kg;;;L
 castravete;35;kg;5;;E
 sfecla;9;kg;;;E
 vinete;35;kg;;;E
 dovlecei;25;kg;;;E
 conopida;35;kg;;;E
-ciuperci;90;kg;;;E
-salata;18;buc;;;E
-verdeata;10;buc;;;E
+ciuperci;129.7;kg;;;L
+salata;111;buc;;;L
+verdeata;22;buc;;;L
 patrunjel;10;buc;;;E
 marar;10;buc;;;E
-broccoli;45;kg;;;E
+broccoli;198.1;kg;;;L
 spanac;60;kg;;;E
-hrisca;45;kg;;;E
-bulgur;38;kg;;;E
+hrisca;48.7;kg;;;L
+bulgur;53.3;kg;;;L
 cuscus;40;kg;;;E
-linte;45;kg;;;E
-naut;45;kg;;;E
+linte;54.2;kg;;;L
+naut;46.3;kg;;;L
 malai;18;kg;;;E
-ovaz;35;kg;;;E
-fulgi de ovaz;35;kg;;;E
-cereale;70;kg;;;E
-musli;90;kg;;;E
-drojdie;5;buc;;;E
-maioneza;28;buc;;;E
-ketchup;22;buc;;;E
-mustar;16;buc;;;E
-dulceata;40;buc;;;E
-sos;25;buc;;;E
-condimente;12;buc;;;E
+ovaz;29.1;kg;;;L
+fulgi de ovaz;25.5;kg;;;L
+cereale;157.3;kg;;;L
+musli;93.4;kg;;;L
+drojdie;21;buc;;;L
+maioneza;30;buc;;;L
+ketchup;18;buc;;;L
+mustar;17;buc;;;L
+dulceata;61;buc;;;L
+sos;30;buc;;;L
+condimente;40;buc;;;L
 paine alba;12;buc;;;E
 paine neagra;14;buc;;;E
 lipie;12;buc;;;E
-chifla;5;buc;;;E
+chifla;9;buc;;;L
 franzela;8;buc;;;E
 baghete;10;buc;;;E
 cornuri;6;buc;;;E
 cozonac;55;buc;;;E
-placinta;15;buc;;;E
-mascarpone;45;buc;;;E
+placinta;59;buc;;;L
+mascarpone;68;buc;;;L
 ricotta;40;buc;;;E
-mozzarella;35;buc;;;E
+mozzarella;40;buc;;;L
 urda;100;kg;40;;E
-frisca;35;buc;;;E
+frisca;19;buc;;;L
 sana;20;l;;;E
-branzica;12;buc;;;E
-parizer;100;kg;;;E
-crenvursti;110;kg;;;E
-mici;120;kg;;;E
+branzica;6;buc;;;L
+parizer;102;kg;;;L
+crenvursti;95;kg;;;L
+mici;144;kg;;;L
 bacon;180;kg;;;E
 slanina;110;kg;;;E
-pate;18;buc;;;E
-curcan;95;kg;;;E
-fileu de pui;95;kg;;;E
+pate;20;buc;;;L
+curcan;100;kg;;;L
+fileu de pui;110;kg;;;L
 aripioare;60;kg;;;E
-ficat;45;kg;;;E
+ficat;313.2;kg;;;L
 cotlet;120;kg;;;E
-hering;60;kg;;;E
-macrou;80;kg;;;E
-somon;350;kg;;;E
-ton;38;buc;;Conserva de ton;E
-conserva;30;buc;;;E
-conserve;30;buc;;;E
-mazare;22;buc;;;E
-porumb;20;buc;;;E
-cola;17;l;;;E
-nectar;22;l;;;E
-compot;30;buc;;;E
-limonada;18;l;;;E
-sirop;45;buc;;;E
-energizant;22;buc;;;E
-cacao;40;buc;;;E
+hering;147.7;kg;;;L
+macrou;176.2;kg;;;L
+somon;249.9;kg;;;L
+ton;56;buc;;Conserva de ton;L
+conserva;12;buc;;;L
+conserve;12;buc;;;L
+mazare;15;buc;;;L
+porumb;17;buc;;;L
+cola;16.7;l;;;L
+nectar;19;l;;;L
+compot;35;buc;;;L
+limonada;36.9;l;;;L
+sirop;30;buc;;;L
+energizant;13;buc;;;L
+cacao;33;buc;;;L
 nes;70;buc;;;E
-cappuccino;55;buc;;;E
-caramele;60;kg;;;E
+cappuccino;33;buc;;;L
+caramele;259.9;kg;;;L
 jeleuri;80;kg;;;E
-halva;60;kg;;;E
+halva;135.7;kg;;;L
 seminte;12;buc;;;E
 popcorn;18;buc;;;E
-vafe;18;buc;;;E
-prosop de hartie;20;buc;;;E
-burete;5;buc;;;E
+vafe;10;buc;;;L
+prosop de hartie;60;buc;;;L
+burete;22;buc;;;L
 saci de gunoi;15;buc;;;E
-detergent de vase;30;buc;;;E
+detergent de vase;37;buc;;;L
 praf de spalat;110;buc;;;E
 balsam de rufe;70;buc;;;E
-deodorant;55;buc;;;E
-gel de dus;55;buc;;;E
-periuta de dinti;25;buc;;;E
-scutece;180;buc;;;E
-pampers;180;buc;;;E
-baterii;40;buc;;;E
+deodorant;66;buc;;;L
+gel de dus;93;buc;;;L
+periuta de dinti;49;buc;;;L
+scutece;239;buc;;;L
+pampers;145;buc;;;L
+baterii;79;buc;;;L
 becuri;30;buc;;;E
 oua de prepelita;30;buc;;;E
