@@ -122,13 +122,18 @@ def main():
                 f[1] = ("%g" % med); f[5] = "L"; changed += 1
         out.append(";".join(f))
     open(path, "w", encoding="utf-8").write("\n".join(out) + "\n")
-    with open(os.path.join(ROOT, "offers.csv"), "w", encoding="utf-8", newline="") as fh:
+    op = os.path.join(ROOT, "offers.csv")
+    old_offers = open(op, "rb").read() if os.path.exists(op) else b""
+    with open(op, "w", encoding="utf-8", newline="") as fh:
         w = csv.writer(fh, delimiter=";"); w.writerow(["magazin", "produs", "pret"])
         for o in sorted(offers, key=lambda x: (x["store"], x["name"])): w.writerow([o["store"], o["name"], o["price"]])
     print(f"{len(offers)} oferte, {changed} produse actualizate în prices.csv")
-    if changed:
+    offers_changed = open(op, "rb").read() != old_offers
+    if changed or offers_changed:
         mp = os.path.join(ROOT, "version.json")
         m = json.load(open(mp, encoding="utf-8"))
+        if not any(fe["name"] == "offers.csv" for fe in m["files"]):
+            m["files"].append({"name": "offers.csv", "url": "offers.csv", "sha256": ""})
         m["version"] = int(m.get("version", 1)) + 1
         m["notes"] = "Preturi actualizate " + time.strftime("%d.%m.%Y")
         for fe in m["files"]:
