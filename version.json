@@ -1,6 +1,6 @@
 {
-  "version": 8,
-  "notes": "Baza de produse extinsa (+177)",
+  "version": 9,
+  "notes": "Preturi actualizate 12.12.2026",
   "files": [
     {
       "name": "labels.txt",
@@ -10,7 +10,7 @@
     {
       "name": "prices.csv",
       "url": "prices.csv",
-      "sha256": "d721a4b3f04d00bffd4d7194edc525d367d28882a620311103f845cde936d232"
+      "sha256": "62b5c5b0383bbee19f6f2497a6eacf2282efd761091045bd842451c4aadadd4d"
     },
     {
       "name": "stores.csv",
