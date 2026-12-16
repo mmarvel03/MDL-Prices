@@ -67,7 +67,7 @@ piper;12;buc;;;E
 cafea;471.8;kg;70;;L
 ceai;31;buc;;;L
 suc;30.2;l;;Suc;L
-bere;18;buc;;;E
+bere;17;buc;;;L
 vin;91;buc;;;L
 ciocolata;26;buc;;;L
 biscuiti;20;buc;;;L
@@ -78,7 +78,7 @@ detergent;119;buc;;;L
 sapun;41;buc;;;L
 sampon;72;buc;;;L
 pasta de dinti;49;buc;;;L
-hartie igienica;50;buc;;;E
+hartie igienica;51;buc;;;L
 servetele;24;buc;;;L
 
 # ---- estimari extinse (E) – preturi orientative, se inlocuiesc cu preturi reale prin actualizarea datelor ----
@@ -91,8 +91,8 @@ ananas;60.1;kg;;;L
 rosie;57.8;kg;;;L
 castravete;35;kg;5;;E
 sfecla;9;kg;;;E
-vinete;35;kg;;;E
-dovlecei;25;kg;;;E
+vinete;53.8;kg;;;L
+dovlecei;53.9;kg;;;L
 conopida;35;kg;;;E
 ciuperci;189.8;kg;;;L
 salata;111;buc;;;L
@@ -138,7 +138,7 @@ parizer;107.2;kg;;;L
 crenvursti;105;kg;;;L
 mici;98.1;kg;;;L
 bacon;180;kg;;;E
-slanina;110;kg;;;E
+slanina;226.2;kg;;;L
 pate;19;buc;;;L
 curcan;100;kg;;;L
 fileu de pui;110;kg;;;L
@@ -166,7 +166,7 @@ caramele;319.2;kg;;;L
 jeleuri;80;kg;;;E
 halva;160;kg;;;L
 seminte;12;buc;;;E
-popcorn;18;buc;;;E
+popcorn;9;buc;;;L
 vafe;10;buc;;;L
 prosop de hartie;56;buc;;;L
 burete;19;buc;;;L
@@ -206,7 +206,7 @@ gogosi;12;buc;;;E
 croissant;13;buc;;;L
 mamaliga;25;kg;;;E
 salata de legume;40;buc;;;E
-margarina;45;buc;;;E
+margarina;19;buc;;;L
 branza feta;280.7;kg;;;L
 branza de capra;200;kg;;;E
 parmezan;380;kg;;;E
@@ -221,7 +221,7 @@ toba;90;kg;;;E
 sosiste;95;kg;;;E
 icre;44;buc;;;L
 creveti;239.9;kg;;;L
-calmar;160;kg;;;E
+calmar;325.2;kg;;;L
 peste afumat;140;kg;;;E
 peste sarat;100;kg;;;E
 crap;70;kg;;;E
@@ -245,18 +245,18 @@ grepfrut;50;kg;;;E
 rodie;90;kg;;;E
 mango;199.9;kg;;;L
 curmale;180;kg;;;E
-smochine;200;kg;;;E
+smochine;125;kg;;;L
 nectarine;60;kg;;;E
 gutui;40;kg;;;E
 pepene galben;25;kg;;;E
 pepene verde;12;kg;;;E
-crupe;40;kg;;;E
+crupe;40.6;kg;;;L
 mei;30;kg;;;E
 arpa;25;kg;;;E
 amidon;40;buc;;;E
 zahar pudra;40;buc;;;E
 zahar vanilat;8;buc;;;E
-praf de copt;8;buc;;;E
+praf de copt;31;buc;;;L
 vanilie;13;buc;;;L
 scortisoara;12;buc;;;E
 frunze de dafin;8;buc;;;E
@@ -271,7 +271,7 @@ cafea boabe;280;kg;;;L
 cafea solubila;110;buc;;;L
 cafea capsule;106;buc;;;L
 cicoare;30;buc;;;E
-ceai verde;30;buc;;;E
+ceai verde;24;buc;;;L
 ceai negru;35;buc;;;L
 ceai de plante;25;buc;;;E
 apa plata;45.9;l;;;L
@@ -287,7 +287,7 @@ kvas;18;l;;;E
 vodca;75;buc;;;L
 whisky;250;buc;;;L
 whiskey;260;buc;;;L
-coniac;250;buc;;;E
+coniac;74;buc;;;L
 divin;109;buc;;;L
 rom;242;buc;;;L
 gin;145;buc;;;L
