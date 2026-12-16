@@ -39,7 +39,7 @@ sunca;120;kg;;;L
 peste;126.8;kg;;;L
 cartofi;71;kg;3;;L
 cartof;71;kg;3;;L
-ceapa;10;kg;2;;E
+ceapa;277.9;kg;2;;L
 usturoi;68;kg;6;;L
 morcov;14;kg;2;;E
 morcovi;14;kg;2;;E
@@ -180,7 +180,7 @@ periuta de dinti;62;buc;;;L
 scutece;200;buc;;;L
 pampers;250;buc;;;L
 baterii;60;buc;;;L
-becuri;30;buc;;;E
+becuri;25;buc;;;L
 oua de prepelita;30;buc;;;E
 
 # ---- produse noi (E): se inlocuiesc singure cu preturi reale cand scriptul gaseste oferte ----
@@ -301,7 +301,7 @@ cidru;25;buc;;;E
 bomboane de ciocolata;150;kg;;;E
 guma de mestecat;30;buc;;;L
 ciocolata neagra;26;buc;;;L
-ciocolata cu lapte;22;buc;;;E
+ciocolata cu lapte;32;buc;;;L
 baton de ciocolata;12;buc;;;E
 pate de ciocolata;60;buc;;;E
 prajituri;213.6;kg;;;L
@@ -331,7 +331,7 @@ betisoare de urechi;15;buc;;;E
 apa de gura;62;buc;;;L
 parfum;200;buc;;;L
 lac de par;60;buc;;;E
-detergent de rufe;120;buc;;;E
+detergent de rufe;95;buc;;;L
 tablete pentru masina de spalat vase;150;buc;;;E
 odorizant;56;buc;;;L
 clor;25;buc;;;E
