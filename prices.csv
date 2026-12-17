@@ -18,7 +18,7 @@ carne de pui;63.99;kg;;Pulpa de pui Porumbaca;L
 pulpe;63.99;kg;;Pulpa de pui Porumbaca;L
 pui;63.99;kg;;Pulpa de pui Porumbaca;L
 # ---- estimari (E) ----
-paine;12;buc;;;E
+paine;21;buc;;;L
 painica;4;buc;;;E
 covrigi;11;buc;;;L
 lapte praf;180;kg;90;;E
@@ -27,13 +27,13 @@ kefir;22;l;;Chefir;E
 branza de vaci;72.8;kg;44;;L
 branza;151.6;kg;60;;L
 cascaval;189.5;kg;57;;L
-telemea;130;kg;52;;E
+telemea;117.8;kg;52;;L
 piept de pui;85.7;kg;;;L
 carne de porc;91.1;kg;;;L
-carne de vita;170;kg;;;E
+carne de vita;224.8;kg;;;L
 carne tocata;90.1;kg;;;L
 carne;92.7;kg;;;L
-carnati;150;kg;;;E
+carnati;159.5;kg;;;L
 salam;151;kg;;;L
 sunca;120;kg;;;L
 peste;126.8;kg;;;L
@@ -41,8 +41,8 @@ cartofi;71;kg;3;;L
 cartof;71;kg;3;;L
 ceapa;277.9;kg;2;;L
 usturoi;68;kg;6;;L
-morcov;14;kg;2;;E
-morcovi;14;kg;2;;E
+morcov;74.9;kg;2;;L
+morcovi;74.9;kg;2;;L
 rosii;57.8;kg;8;;L
 castraveti;32;kg;6;;E
 ardei;82.7;kg;8;;L
@@ -106,7 +106,7 @@ bulgur;38;kg;;;E
 cuscus;40;kg;;;E
 linte;56.7;kg;;;L
 naut;49.1;kg;;;L
-malai;18;kg;;;E
+malai;8.9;kg;;;L
 ovaz;31;kg;;;L
 fulgi de ovaz;27.2;kg;;;L
 cereale;133.1;kg;;;L
@@ -137,12 +137,12 @@ branzica;6;buc;;;L
 parizer;107.2;kg;;;L
 crenvursti;105;kg;;;L
 mici;98.1;kg;;;L
-bacon;180;kg;;;E
+bacon;184.2;kg;;;L
 slanina;226.2;kg;;;L
 pate;19;buc;;;L
 curcan;100;kg;;;L
 fileu de pui;110;kg;;;L
-aripioare;60;kg;;;E
+aripioare;80;kg;;;L
 ficat;330.1;kg;;;L
 cotlet;120;kg;;;E
 hering;121.1;kg;;;L
@@ -165,7 +165,7 @@ cappuccino;72;buc;;;L
 caramele;319.2;kg;;;L
 jeleuri;80;kg;;;E
 halva;160;kg;;;L
-seminte;12;buc;;;E
+seminte;11;buc;;;L
 popcorn;9;buc;;;L
 vafe;10;buc;;;L
 prosop de hartie;56;buc;;;L
@@ -209,7 +209,7 @@ salata de legume;40;buc;;;E
 margarina;19;buc;;;L
 branza feta;280.7;kg;;;L
 branza de capra;200;kg;;;E
-parmezan;380;kg;;;E
+parmezan;297.8;kg;;;L
 iaurt de baut;16;buc;;;L
 lapte de cocos;45;buc;;;E
 lapte condensat;32;buc;;;L
@@ -217,7 +217,7 @@ inghetata;68;buc;;;L
 carne marinata;120;kg;;;E
 sunca de pui;120;kg;;;E
 rulada;155.1;kg;;;L
-toba;90;kg;;;E
+toba;105;kg;;;L
 sosiste;95;kg;;;E
 icre;44;buc;;;L
 creveti;239.9;kg;;;L
@@ -239,7 +239,7 @@ muraturi;35;buc;;;E
 masline;89;buc;;;L
 capere;40;buc;;;E
 fructe de padure;86.1;kg;;;L
-afine;200;kg;;;E
+afine;107.3;kg;;;L
 zmeura;171.5;kg;;;L
 grepfrut;50;kg;;;E
 rodie;90;kg;;;E
@@ -342,7 +342,7 @@ insecticid;60;buc;;;E
 saci menajeri;15;buc;;;L
 lavete;24;buc;;;L
 manusi;44;buc;;;L
-matura;60;buc;;;E
+matura;120;buc;;;L
 galeata;60;buc;;;E
 pungi de plastic;15;buc;;;E
 hartie de copt;25;buc;;;E
