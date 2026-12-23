@@ -1,6 +1,6 @@
 {
-  "version": 18,
-  "notes": "Preturi actualizate 22.12.2026",
+  "version": 19,
+  "notes": "Preturi actualizate 23.12.2026",
   "files": [
     {
       "name": "labels.txt",
@@ -20,7 +20,7 @@
     {
       "name": "offers.csv",
       "url": "offers.csv",
-      "sha256": "c32b272a9fc385cca30d9e18fcb00c12a86f6f943dc76d4dc7c9ee4155cff2f3"
+      "sha256": "17668ec51f68aa9276ef5739b910ec27857c31145ae16e5781a2c86d044c9a65"
     }
   ]
 }
