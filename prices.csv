@@ -21,7 +21,7 @@ pui;63.99;kg;;Pulpa de pui Porumbaca;L
 paine;21;buc;;;L
 painica;4;buc;;;E
 covrigi;11;buc;;;L
-lapte praf;180;kg;90;;E
+lapte praf;325.7;kg;90;;L
 unt;171.8;kg;40;Unt;L
 kefir;22;l;;Chefir;E
 branza de vaci;72.8;kg;44;;L
@@ -63,7 +63,7 @@ otet;45;buc;;;L
 miere;172;kg;60;;L
 gem;19;buc;;;L
 sare;14;buc;;;L
-piper;12;buc;;;E
+piper;70;buc;;;L
 cafea;471.8;kg;70;;L
 ceai;31;buc;;;L
 suc;30.2;l;;Suc;L
@@ -123,7 +123,7 @@ paine neagra;14;buc;;;E
 lipie;12;buc;;;E
 chifla;5;buc;;;E
 franzela;8;buc;;;E
-baghete;10;buc;;;E
+baghete;12;buc;;;L
 cornuri;6;buc;;;E
 cozonac;69;buc;;;L
 placinta;64;buc;;;L
@@ -181,7 +181,7 @@ scutece;200;buc;;;L
 pampers;250;buc;;;L
 baterii;60;buc;;;L
 becuri;25;buc;;;L
-oua de prepelita;30;buc;;;E
+oua de prepelita;48;buc;;;L
 
 # ---- produse noi (E): se inlocuiesc singure cu preturi reale cand scriptul gaseste oferte ----
 nuci;236;kg;;;L
@@ -191,7 +191,7 @@ stafide;166.1;kg;;;L
 caise uscate;250;kg;;;E
 prune uscate;113;kg;;;L
 fructe uscate;220;kg;;;E
-fistic;450;kg;;;E
+fistic;287.6;kg;;;L
 caju;480;kg;;;E
 pesmet;10;buc;;;L
 pelmeni;70;kg;;;L
@@ -258,7 +258,7 @@ zahar pudra;40;buc;;;E
 zahar vanilat;8;buc;;;E
 praf de copt;31;buc;;;L
 vanilie;13;buc;;;L
-scortisoara;12;buc;;;E
+scortisoara;117;buc;;;L
 frunze de dafin;8;buc;;;E
 boia;15;buc;;;E
 sos de soia;54;buc;;;L
@@ -302,7 +302,7 @@ bomboane de ciocolata;150;kg;;;E
 guma de mestecat;30;buc;;;L
 ciocolata neagra;26;buc;;;L
 ciocolata cu lapte;32;buc;;;L
-baton de ciocolata;12;buc;;;E
+baton de ciocolata;5;buc;;;L
 pate de ciocolata;60;buc;;;E
 prajituri;213.6;kg;;;L
 pateuri;15;buc;;;E
@@ -343,7 +343,7 @@ saci menajeri;15;buc;;;L
 lavete;24;buc;;;L
 manusi;44;buc;;;L
 matura;120;buc;;;L
-galeata;60;buc;;;E
+galeata;464;buc;;;L
 pungi de plastic;15;buc;;;E
 hartie de copt;25;buc;;;E
 lumanari;91;buc;;;L
@@ -354,7 +354,7 @@ farfurii de unica folosinta;30;buc;;;E
 caiet;12;buc;;;E
 pix;8;buc;;;E
 creion;6;buc;;;E
-hartie A4;130;buc;;;E
+hartie A4;198;buc;;;L
 sosete;23;buc;;;L
 ciorapi;19;buc;;;L
 umbrela;150;buc;;;E
