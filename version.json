@@ -1,6 +1,6 @@
 {
-  "version": 20,
-  "notes": "Preturi actualizate 24.12.2026",
+  "version": 21,
+  "notes": "Preturi actualizate 28.12.2026",
   "files": [
     {
       "name": "labels.txt",
@@ -10,7 +10,7 @@
     {
       "name": "prices.csv",
       "url": "prices.csv",
-      "sha256": "af3dc9caa86ae01ea83b8b882bccc9a671ac6a93eb5b8914b14ef12dc1aa228c"
+      "sha256": "6c875a8a9130091900339a208785fac3a17464c7f9a12f23f4fd8b82960df670"
     },
     {
       "name": "stores.csv",
@@ -20,7 +20,7 @@
     {
       "name": "offers.csv",
       "url": "offers.csv",
-      "sha256": "7822f21fc14126d2ff66061cba16081732226bca0d6e433ff84f1476f36c168d"
+      "sha256": "685de23a8ee390b2fefb398d3e21fdcdacdf265fa020660af4af20acb9497bc1"
     }
   ]
 }
